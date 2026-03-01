@@ -14,12 +14,12 @@ This script keeps Facebook, Instagram, and YouTube usable while reducing reel/sh
 
 1. Install the Tampermonkey browser extension.
 2. Create a new userscript.
-3. Paste the contents of `facebook-no-doomscroll.user.js`.
+3. Paste the contents of `no-doomscroll.user.js`.
 4. Save and make sure the script is enabled.
 
 ## File
 
-- `facebook-no-doomscroll.user.js`
+- `no-doomscroll.user.js`
 
 ## Notes
 
